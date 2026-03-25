@@ -20,6 +20,8 @@ app.use("/api/students", studentRoutes);
 app.use("/api/courses", courseRoutes);
 app.use("/api/enrollments", enrollmentRoutes);
 
-app.listen(5001, () => {
+app.listen(5001, () => 
+  {
   console.log("Server running on port 5001");
+
 });

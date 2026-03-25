@@ -16,7 +16,7 @@ row.innerHTML = `
 <td>${course.courseName}</td>
 <td>${course.instructor}</td>
 <td>${course.credits}</td>
-<td><button onclick="enroll('${course._id}')">Enroll</button></td>
+<td><button class="enroll-btn" onclick="enroll('${course._id}')">Enroll</button></td>
 `;
 
 table.appendChild(row);

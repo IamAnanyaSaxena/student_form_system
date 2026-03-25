@@ -1,5 +1,4 @@
 document.getElementById("registerForm").addEventListener("submit", async function(e){
-
 e.preventDefault();
 
 const name = document.getElementById("name").value;

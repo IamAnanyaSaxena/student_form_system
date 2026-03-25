@@ -1,71 +1,128 @@
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family: Arial, Helvetica, sans-serif;
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-body{
-height:100vh;
-display:flex;
-justify-content:center;
-align-items:center;
+body {
+background: linear-gradient(135deg, #667eea, #764ba2);
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
 }
 
-form{
-background:white;
-padding:40px;
-border-radius:10px;
-box-shadow:0 10px 25px rgba(0,0,0,0.2);
-width:350px;
-display:flex;
-flex-direction:column;
-gap:15px;
+
+.container {
+background: white;
+padding: 40px;
+border-radius: 10px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+width: 380px;
 }
 
-h2{
-position:absolute;
-top:250px;
-color:rgb(0, 0, 0);
-font-size:32px;
+h2 {
+text-align: center;
+margin-bottom: 25px;
+color: #333;
 }
 
-input{
-padding:12px;
-border:1px solid #ccc;
-border-radius:5px;
-font-size:16px;
-transition:0.3s;
+
+form {
+display: flex;
+flex-direction: column;
 }
 
-input:focus{
-border-color:#4facfe;
-outline:none;
-box-shadow:0 0 5px rgba(79,172,254,0.5);
+label {
+margin-bottom: 5px;
+font-size: 14px;
+color: #444;
 }
 
-button{
-padding:12px;
-background:#4facfe;
-color:white;
-border:none;
-border-radius:5px;
-font-size:16px;
-cursor:pointer;
-transition:0.3s;
+input {
+padding: 10px;
+margin-bottom: 18px;
+border-radius: 5px;
+border: 1px solid #ccc;
+font-size: 14px;
+transition: 0.2s;
 }
 
-button:hover{
-background:#2e8df7;
+input:focus {
+border-color: #667eea;
+outline: none;
+box-shadow: 0 0 5px rgba(102,126,234,0.3);
 }
 
-a{
-text-align:center;
-text-decoration:none;
-color:#4facfe;
-font-weight:bold;
+
+button {
+padding: 12px;
+border: none;
+border-radius: 6px;
+background: #667eea;
+color: white;
+font-size: 15px;
+cursor: pointer;
+transition: 0.3s;
 }
 
-a:hover{
-text-decoration:underline;
+button:hover {
+background: #5563d1;
+}
+
+
+.link {
+margin-top: 15px;
+text-align: center;
+}
+
+.link a {
+color: #667eea;
+text-decoration: none;
+font-size: 14px;
+}
+
+.link a:hover {
+text-decoration: underline;
+}
+
+
+.dashboard {
+width: 900px;
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+
+th, td {
+padding: 12px;
+text-align: center;
+border-bottom: 1px solid #eee;
+}
+
+th {
+background: #667eea;
+color: white;
+}
+
+tr:hover {
+background: #f7f7f7;
+}
+
+.enroll-btn {
+background: #28a745;
+padding: 8px 12px;
+font-size: 14px;
+}
+
+.enroll-btn:hover {
+background: #1f8a38;
 }

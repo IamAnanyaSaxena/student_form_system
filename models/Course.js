@@ -5,5 +5,4 @@ const courseSchema = new mongoose.Schema({
   instructor: String,
   credits: Number
 });
-
 module.exports = mongoose.model("Course", courseSchema);
